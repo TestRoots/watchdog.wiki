@@ -1,7 +1,10 @@
 On this page, we describe the development process that any persons contributing to WatchDog should adhere to.
 
 # IDE
-WatchDog is an Eclipse plugin. At the moment, we develop it in Java 1.7. Following the "eat your own dog food" principle, we use Eclipse for its development. All developers should have WatchDog installed and running in their development IDE.
+WatchDog is an Eclipse plugin. At the moment, we it is built and written for Java 1.7. Following the "eat your own dog food" principle, we use Eclipse for its development. You need the [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/keplersr1) version. All developers should have WatchDog installed and running in their development instance of the IDE.
 
 # Issue Task Manager
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Other, non-technical tasks can and should also be managed via Github's issue manager.
+
+# Code Review
+Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
