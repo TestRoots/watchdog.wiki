@@ -1,4 +1,4 @@
-On this page, we describe the development process that any persons contributing to WatchDog should adhere to.
+On this page, we describe the development process that all team members contributing to TestRoots must adhere to.
 
 # IDE
 WatchDog is an Eclipse plugin. At the moment, we it is built and written for Java 1.7. Following the "eat your own dog food" principle, we use Eclipse for its development. You need the [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/keplersr1) version. All developers should have WatchDog installed and running in their development instance of the IDE.
