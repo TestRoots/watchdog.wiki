@@ -3,6 +3,8 @@ On this page, we describe the development process that all team members contribu
 # IDE
 WatchDog is an Eclipse plugin. At the moment, we it is built and written for Java 1.7. Following the "eat your own dog food" principle, we use Eclipse for its development. You need the [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/keplersr1) version. All developers should have WatchDog installed and running in their development instance of the IDE.
 
+For Maven, you need [m2e](https://www.eclipse.org/m2e/download/) for IDE-supported project building. As we are also using [Tycho](https://eclipse.org/tycho/), you need the tycho configuration connector in m2e's marketplace.
+
 # Issue Task Manager
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Other, non-technical tasks can and should also be managed via Github's issue manager.
 
