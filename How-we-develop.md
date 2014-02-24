@@ -7,7 +7,9 @@ WatchDog is an Eclipse plugin. At the moment, we it is built and written for Jav
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Other, non-technical tasks can and should also be managed via Github's issue manager.
 
 # Continuous Integration
-We use Travis CI as our build server. It can be reached under https://travis-ci.org/TestRoots/watchdog. At the moment, our status is: ![](https://api.travis-ci.org/TestRoots/watchdog.png?branch=master)
+We use Travis CI as our build server. It can be reached under https://travis-ci.org/TestRoots/watchdog. 
+
+At the moment, our build status is: ![](https://api.travis-ci.org/TestRoots/watchdog.png?branch=master)
 
 # Code Review
 Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
