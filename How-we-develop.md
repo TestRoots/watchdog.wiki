@@ -20,8 +20,8 @@ Every change must undergo code review before acceptance into the main branch. Th
 
 # Workflow
 1. Create new issue in issue tracker https://github.com/TestRoots/watchdog/issues.
-2. Create local branch in git (`git branch your_branch`).
+2. Create local branch in git: `git branch your_branch`
 3. Make your modifications. Every commit must reference the issue id from (1).
 5. Make sure `mvn clean verify` builds correctly.
-4. Once your work is complete, push the local branch to `remote git push --set-upstream origin your_branch`.
+4. Once your work is complete, push the local branch to remote: `git push --set-upstream origin your_branch`
 5. File a pull request on the remote branch for integration to `master`.
