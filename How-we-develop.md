@@ -3,7 +3,9 @@ On this page, we describe the development process that all team members contribu
 # IDE
 WatchDog is an Eclipse plugin. At the moment, it is built and written for Java 1.7. Following the "eat your own dog food" principle, we use the Eclipse IDE for its development. You need the [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/keplersr1) version. All developers should have WatchDog installed and running in their development instance of the IDE. It is paramount to use Eclipse, as it will automatically enforce our code style when saving.
 
-For Maven, you need [m2e](https://www.eclipse.org/m2e/download/) for IDE-supported project building. As we are also using [Tycho](https://eclipse.org/tycho/), you need the tycho configuration connector in m2e's marketplace.
+As our headless build tool we are using Maven. As a developer, you need Maven, even if you do not regularly want to use it for building.
+
+Optional: For Maven IDE support, you need [m2e](https://www.eclipse.org/m2e/download/) for IDE-supported POM.xml-file editing. As we are also using [Tycho](https://eclipse.org/tycho/), you need the tycho configuration connector in m2e's marketplace.
 
 # Issue Task Manager
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Non-technical tasks can and should also be managed via Github's issue manager.
@@ -15,3 +17,11 @@ At the moment, our build status is ![](https://api.travis-ci.org/TestRoots/watch
 
 # Code Review
 Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
+
+# Workflow
+1. Create new issue in issue tracker https://github.com/TestRoots/watchdog/issues.
+2. Create local branch in git (`git branch your_branch`).
+3. Make your modifications. Every commit must reference the issue id from (1).
+5. Make sure `mvn clean verify` builds correctly.
+4. Once your work is complete, push the local branch to `remote git push --set-upstream origin your_branch`.
+5. File a pull request on the remote branch for integration to `master`.
