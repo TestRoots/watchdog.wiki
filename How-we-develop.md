@@ -29,6 +29,9 @@ Optional: For Maven IDE support, you need [m2e](https://www.eclipse.org/m2e/down
 # Issue Task Manager
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Non-technical tasks can and should also be managed via Github's issue manager.
 
+# Build dependencies
+Eclipse plugins are OSGI bundles. As such, they are Manifest-first in the maven build process and therefore cannot use Maven's pom-first dependency resolution mechanism. However, we want to use Maven for automatic dependency resolution. Therefore, we have a project "WatchDogLib" which builds a jar containing all dependencies. This jar is then copied to WatchDog, where we statically reference it. Therefore, if you need to add a new dependency in WatchDog, WatchDogLib/pom.xml is the place to define it. 
+
 # Continuous Integration
 We use Travis CI as our build server. It can be reached under https://travis-ci.org/TestRoots/watchdog. 
 
