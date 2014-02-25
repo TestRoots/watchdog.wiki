@@ -18,6 +18,17 @@ At the moment, our build status is ![](https://api.travis-ci.org/TestRoots/watch
 # Code Review
 Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
 
+# Getting started
+1. Install Eclipse. (Optional: Install Eclipse plugins.)
+2. Install Maven.
+3. Clone Git repository branch master.
+4. Cd to Git repository and `mvn clean verify`. This must succeed.
+5. Import all Eclipse projects from the git repository.
+6. Everything should compile.
+7. Install the WatchDog Plugin either from your local build or from the website.
+
+Have a look at the section "Workflow" to get to know how we develop.
+
 # Workflow
 1. Create new issue in issue tracker https://github.com/TestRoots/watchdog/issues.
 2. Create local branch in git: `git branch your_branch`
