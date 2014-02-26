@@ -4,6 +4,8 @@ There is a tutorial on how to use Eclipse Tycho, http://www.vogella.com/tutorial
 
 This tutorial features on how to get an update site up and running. http://www.vogella.com/tutorials/EclipsePlugIn/article.html
 
+# Update Site. After running maven, the deployable update site is put into git-repo/p2updatesite/target/.
+
 # Testing
 A search revealed the following GUI plugin testing tools for Eclipse:
 * http://q7.xored.com/ -- Looks extremely professional, "Tycho within a few minutes"
