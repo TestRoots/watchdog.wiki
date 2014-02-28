@@ -20,3 +20,5 @@ A search revealed the following GUI plugin testing tools for Eclipse:
 * Create Twitter Account TestRoots. Currently owned by a suspicious guy named "Test guy". 
 * Create webpage about TestRoots
 * Acquire Domain testRoots (see ITS)
+
+# Eclipse says that messes with UI should be done in separate thread in Activator. We don't do that. Unsure if it's a problem.
