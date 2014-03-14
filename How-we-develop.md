@@ -5,11 +5,13 @@ On this page, we describe the development process that all team members contribu
 2. Install Maven.
 3. Clone Git repository branch master.
 4. Cd to Git repository and `mvn clean verify`. This must succeed.
-5. Import all Eclipse projects from the git repository.
+5. Open Eclipse, and import all Eclipse projects from the main directory of the git repository.
 6. Everything should compile.
-7. Install the WatchDog Plugin either from your local build or from the website. `Open Help > Install New Software ... > Add`.
-8. To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/p2updatesite/target/repository`. Add this folder. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
-9. To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as location. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
+7. Execute the Unit tests as `Run As > JUnit tests`. All tests must succeed.
+8. Execute the SWTBot UI tests as `Run As > JUnit Plugin tests`. All tests must succeed.
+9. Install the WatchDog Plugin either from your local build or from the website. `Open Help > Install New Software ... > Add`.
+9a. To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/p2updatesite/target/repository`. Add this folder. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
+9b. To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as location. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
 Have a look at the section "Workflow" to get to know how we develop.
 
 # Workflow
@@ -24,6 +26,8 @@ Have a look at the section "Workflow" to get to know how we develop.
 WatchDog is an Eclipse plugin. At the moment, it is built and written for Java 1.7. Following the "eat your own dog food" principle, we use the Eclipse IDE for its development. You need the [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/keplersr1) version. All developers should have WatchDog installed and running in their development instance of the IDE. It is paramount to use Eclipse, as it will automatically enforce our code style when saving.
 
 As our headless build tool we are using Maven. As a developer, you need Maven, even if you do not regularly want to use it for building.
+
+Our plugin tests use [SWTBot](http://eclipse.org/swtbot/). Install SWTBot via the update site: `http://download.eclipse.org/technology/swtbot/releases/latest/`
 
 Optional: For Maven IDE support, you need [m2e](https://www.eclipse.org/m2e/download/) for IDE-supported POM.xml-file editing. As we are also using [Tycho](https://eclipse.org/tycho/), you need the tycho configuration connector in m2e's marketplace.
 
