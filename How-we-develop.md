@@ -1,7 +1,7 @@
 On this page, we describe the development process that all team members contributing to TestRoots must adhere to.
 
 # Getting started
-1. Install Eclipse. (Optional: Install Eclipse plugins.)
+1. Install Eclipse. (Optional: Install Eclipse plugins.) Details under section IDE on this page.
 2. Install Maven.
 3. Clone Git repository branch master.
 4. Cd to Git repository and `mvn clean verify`. This must succeed.
@@ -37,7 +37,6 @@ Eclipse plugins are OSGI bundles. As such, they are Manifest-first in the maven 
 We use Travis CI as our build server. It can be reached under https://travis-ci.org/TestRoots/watchdog. 
 
 At the moment, our build status is ![](https://api.travis-ci.org/TestRoots/watchdog.png?branch=master).
-
 
 # Testing
 Being quality-driven, WatchDog makes extensive use of both unit and UI tests. JUnit is the test driver for both kinds of tests; the JUnit tests are collected in an Eclipse fragment project, complementing the original IDE plugin. This "merges" the unit tests into the original project, as if they were located in one project. However, they are still separate projects, so that on building the project our artefact does not contain the unit tests. The UI tests are SWTBot tests. When executing them, it is paramount to leave Eclipse in the focus, otherwise they fail.
