@@ -7,9 +7,9 @@ On this page, we describe the development process that all team members contribu
 4. Cd to Git repository and `mvn clean verify`. This must succeed.
 5. Import all Eclipse projects from the git repository.
 6. Everything should compile.
-7. Install the WatchDog Plugin either from your local build or from the website.
-Once you ran step (4), your local build is located under <Git repository>/p2updatesite/target/repository. To install your home-built version of WatchDog, navigate to this folder via Help > Install New Software ... > Add > Local. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
-
+7. Install the WatchDog Plugin either from your local build or from the website. `Open Help > Install New Software ... > Add`.
+7.1  To install your home-built version of WatchDog, click on > Local. Once you ran step (4), your local build is located under `<Git repository>/p2updatesite/target/repository`. Add this folder. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
+7.2 To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as location. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
 Have a look at the section "Workflow" to get to know how we develop.
 
 # Workflow
@@ -44,4 +44,3 @@ Being quality-driven, WatchDog makes extensive use of both unit and UI tests. JU
 
 # Code Review
 Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
-
