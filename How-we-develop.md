@@ -10,8 +10,8 @@ On this page, we describe the development process that all team members contribu
 7. Execute the Unit tests as `Run As > JUnit tests`. All tests must succeed.
 8. Execute the SWTBot UI tests as `Run As > JUnit Plugin tests`. All tests must succeed.
 9. Install the WatchDog Plugin either from your local build or from the website. `Open Help > Install New Software ... > Add`.
-9a. To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/p2updatesite/target/repository`. Add this folder. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
-9b. To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as location. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
+9. a) To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/p2updatesite/target/repository`. Add this folder. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
+9. b) To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as location. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
 Have a look at the section "Workflow" to get to know how we develop.
 
 # Workflow
