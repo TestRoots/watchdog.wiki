@@ -37,6 +37,10 @@ We use Travis CI as our build server. It can be reached under https://travis-ci.
 
 At the moment, our build status is ![](https://api.travis-ci.org/TestRoots/watchdog.png?branch=master).
 
+
+# Testing
+Being quality-driven, WatchDog makes extensive use of both unit and UI tests. JUnit is the test driver for both kinds of tests; the JUnit tests are collected in an Eclipse fragment project, complementing the original IDE plugin. This "merges" the unit tests into the original project, as if they were located in one project. However, they are still separate projects, so that on building the project our artefact does not contain the unit tests. The UI tests are SWTBot tests. When executing them, it is paramount to leave Eclipse in the focus, otherwise they fail.
+
 # Code Review
 Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
 
