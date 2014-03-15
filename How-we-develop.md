@@ -1,7 +1,7 @@
 On this page, we describe the development process that all team members contributing to TestRoots must adhere to.
 
 # Getting started
-1. Install Eclipse. (Optional: Install Eclipse plugins.) Details under section IDE on this page.
+1. Install Eclipse. Details under section IDE on this page. (Optional: Install Eclipse plugins.)
 2. Install Maven.
 3. Clone Git repository branch master.
 4. Cd to Git repository and `mvn clean verify`. This must succeed.
