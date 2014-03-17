@@ -6,3 +6,4 @@
 * POST/GET $(BASEURL)/user/$id/info transfer user data (such as company, ..., wants to participate in prize)
 * POST $(BASEURL)/user/$id/intervals
 
+Provide method for manual export in case no internet access?
