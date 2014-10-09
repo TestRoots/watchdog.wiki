@@ -52,5 +52,5 @@ Every change must undergo code review before acceptance into the main branch. Th
 Builds are created automatically every 10 minutes.
 Creating a new relase involves increasing the version number in several places.
 To make things easier, you can use this command (to bump from 1.0.1 to 1.0.2 in this example):
-`find . -type f ! -path "*.git*" ! -path "*/libs/*" | xargs sed -i 's/1.0.1/1.0.2/g'`
+`find . -type f ! -path "*.git*" ! -path "*/libs/*" | xargs sed -i 's/1\.0\.1/1\.0\.2/g'`
 Please check the diff before committing!
