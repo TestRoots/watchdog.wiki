@@ -27,8 +27,6 @@ WatchDog is an Eclipse plugin. At the moment, it is built and written for Java 1
 
 As our headless build tool we are using Maven. As a developer, you need Maven, even if you do not regularly want to use it for building.
 
-Our plugin tests use [SWTBot](http://eclipse.org/swtbot/). Install SWTBot via the update site: `http://download.eclipse.org/technology/swtbot/releases/latest/`
-
 Optional: For Maven IDE support, you need [m2e](https://www.eclipse.org/m2e/download/) for IDE-supported POM.xml-file editing. As we are also using [Tycho](https://eclipse.org/tycho/), you need the tycho configuration connector in m2e's marketplace.
 
 # Issue Task Manager
