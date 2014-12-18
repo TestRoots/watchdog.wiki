@@ -13,6 +13,7 @@ On this page, we describe the development process that all team members contribu
 10. To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/p2updatesite/target/repository`. Add this folder. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
 11. To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as location. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
 Have a look at the section "Workflow" to get to know how we develop.
+The latest development build is storred under `http://www.watchdog.testroots.org/updatesite_snaphsot` (checked-out automatically and built on master).
 
 # Workflow
 1. Create new issue in issue tracker https://github.com/TestRoots/watchdog/issues.
@@ -41,10 +42,13 @@ We use Travis CI as our build server. It can be reached under https://travis-ci.
 At the moment, our build status is ![](https://api.travis-ci.org/TestRoots/watchdog.png?branch=master).
 
 # Testing
-Being quality-driven, WatchDog makes extensive use of both unit and UI tests. JUnit is the test driver for both kinds of tests; the JUnit tests are collected in an Eclipse fragment project, complementing the original IDE plugin. This "merges" the unit tests into the original project, as if they were located in one project. However, they are still separate projects, so that on building the project our artefact does not contain the unit tests. The UI tests are SWTBot tests. When executing them, it is paramount to leave Eclipse in the focus, otherwise they fail.
+Being quality-driven, WatchDog makes extensive use of both unit and UI tests. JUnit is the test driver for both kinds of tests; the JUnit tests are collected in an Eclipse fragment project, complementing the original IDE plugin. This "merges" the unit tests into the original project, as if they were located in one project. However, they are still separate projects, so that on building the project our artefact does not contain the unit tests.
 
 # Code Review
 Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
+
+# Teamscale
+We use Teamscale as a dashboard to monitor our general product quality. Register yourself here: https://demo.teamscale.com The number of findings in our product should be kept as low as possible. 
 
 # Creating a new release
 Builds are created automatically every 10 minutes.
