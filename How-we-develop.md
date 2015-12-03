@@ -5,11 +5,11 @@ On this page, we describe the development process that all team members contribu
 2. Install Maven.
 3. Clone Git repository branch master.
 4. Cd to Git repository and call `travis_build.sh`. This should succeed if the current CI build status is also successful.
+5. Setup the WatchDog project for IntelliJ and Eclipse.
+6. Install WatchDog for IntelliJ and Eclipse and set it up at least for your WatchDog development workspaces.
 
-5. Install the WatchDog Plugin either from your local build or from the website. `Open Help > Install New Software ... > Add`.
-6a. To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/p2updatesite/target/repository`. Add this folder. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
-6b. To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as location. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog.
-Have a look at the section "Workflow" to get to know how we develop.
+
+Study the section "Workflow" to get to know how we develop.
 The latest development build is stored under `http://www.watchdog.testroots.org/updatesite_snaphsot` (checked-out automatically and built on master).
 
 # Workflow
@@ -27,7 +27,7 @@ WatchDog is an Eclipse and IntelliJ plugin. It is built and written for Java 1.7
 
 Get Started To Develop
 ----------------------
-In this section, we describe how WatchDog needs to be setup. It is important to have both plugins and development environments set-up to catch 
+In this section, we describe how WatchDog needs to be setup. It is important to have both plugins and development environments set-up to catch potential induced problems even if you only intend to modify one.
 
 ### Eclipse
 1. Download RCP or PDE version.
@@ -46,7 +46,14 @@ In this section, we describe how WatchDog needs to be setup. It is important to 
 8. File > Project Sturcture and from remove the newly created WatchDogCore module and the fully qualified nl.tudelft.WatchDogCore (leaving "> Core" and WatchDog), as in step 5.
 9. Works.
 
-As our headless build tool we are using Maven. As a developer, you need Maven, even if you do not regularly want to use it for building.
+As our headless build tool we are using Maven.
+
+# Install WatchDog
+To install WatchDog locally, follow the process described on http://testroots.org/testroots_watchdog.html. 
+There are two additional options that might be interesting to you:
+
+1. To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/WatchDogEclipse/p2updatesite/target/repository` and `<Git repository>/WatchDogIntelliJ/WatchDog/WatchDog.zip`. Add this folder/zip as a plugin. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
+2. To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as a location of the updatesite in Eclipse (or install via the market place). Follow the instructions in the dialogue and restart Eclipse/IntelliJ to activate WatchDog.
 
 # Issue Task Manager
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Non-technical tasks can and should also be managed via Github's issue manager.
