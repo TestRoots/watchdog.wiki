@@ -13,27 +13,18 @@ This section gives a brief overview of the steps necessary to have a working dev
 
 Study the section "Workflow" to get to know how we develop.
 
-# Workflow
-0. If you are not a core committer: Fork the WatchDog repo.
-1. Create a new issue in issue tracker https://github.com/TestRoots/watchdog/issues.
-2. Create local branch in git: `git branch your_branch`
-3. Make your modifications. Every commit must reference the issue id from (1).
-5. Make sure the project builds correctly through travis_build.sh.
-4. Once your work is complete, push the local branch to remote: `git push --set-upstream origin your_branch`
-5. File a pull request on the remote branch for integration to `master`.
-
 # IDE
 WatchDog is an Eclipse and IntelliJ plugin. It is built and written for Java 1.7. Following the "eat your own dog food" principle, all developers should have WatchDog installed and running in their development instance of the IDE. 
 
 In this section, we describe how WatchDog needs to be setup. It is important to have both plugins and development environments set-up to catch potential induced problems even if you only intend to modify one.
 
-### Eclipse
+## Eclipse
 1. Download RCP or PDE version.
 2. Import all projects from repositories.
 3. Optional: For Maven IDE support, you need [m2e](https://www.eclipse.org/m2e/download/) for IDE-supported POM.xml-file editing. As we are also using [Tycho](https://eclipse.org/tycho/), you need the tycho configuration connector in m2e's marketplace.
 4. Works.
 
-### IntelliJ
+## IntelliJ
 1. Download IC (for testing/SDK), IU (for development) edition
 2. Run IU, create a new Empty Project, best outside of the git repository to avoid accidentally committing it.
 3. (Under File > Project Structure >) Project, define IC as a new Platform SDK. Select it as the Project SDK for the whole Project.
@@ -54,21 +45,30 @@ There are two additional options that might be interesting to you:
 2. The latest development build is stored under `http://www.watchdog.testroots.org/updatesite_snaphsot` (checked-out automatically and built on master).
 
 
-# Issue Task Manager
+# Workflow
+0. If you are not a core committer: Fork the WatchDog repo.
+1. Create a new issue in issue tracker https://github.com/TestRoots/watchdog/issues.
+2. Create local branch in git: `git branch your_branch`
+3. Make your modifications. Every commit must reference the issue id from (1).
+5. Make sure the project builds correctly through travis_build.sh.
+4. Once your work is complete, push the local branch to remote: `git push --set-upstream origin your_branch`
+5. File a pull request on the remote branch for integration to `master`.
+
+## Issue Task Manager
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Non-technical tasks can and should also be managed via Github's issue manager.
 
-# Build dependencies
+## Build dependencies
 Eclipse plugins are OSGI bundles. As such, they are Manifest-first in the maven build process and therefore cannot use Maven's pom-first dependency resolution mechanism. Therefore, we manage our dependencies manually in the lib folder.
 
-# Continuous Integration
+## Continuous Integration
 We use Travis CI as our build server. It can be reached under https://travis-ci.org/TestRoots/watchdog. 
 
 At the moment, our build status is ![](https://api.travis-ci.org/TestRoots/watchdog.png?branch=master).
 
-# Testing
+## Testing
 Being quality-driven, WatchDog makes use of unit testing. the JUnit tests are collected in an Eclipse fragment project, complementing the original Eclipse IDE plugin. 
 
-# Static Analysis
+## Static Analysis
 In WatchDog, we heavily rely on static analysis to ensure product quality.
 
 ### Code Review
@@ -77,10 +77,10 @@ Every change must undergo code review before acceptance into the main branch. Th
 ### Automated Static Analysis
 We use a number of configured automated static analysis tools such as FindBugs, Codeclimate and Teamscale to monitor the quality of our product. We use Teamscale as a dashboard to monitor our general product quality. Register yourself here: https://demo.teamscale.com The number of findings in our product should be kept as low as possible. 
 
-# Deployment
+## Deployment
 The Eclipse IDE updatesite needs to be signed before deployment. Deployment is then a simple mv of directories on our server. For IntelliJ, the plugin repository needs to be updated.
 
-# Creating a new release
+## Creating a new release
 Builds are created automatically every hour on the server, and on-demand on the CI.
 Creating a new relase involves increasing the version number in several places.
 To make things easier, you can use this command (to bump from 1.0.1 to 1.0.2 in this example):
