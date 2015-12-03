@@ -62,10 +62,13 @@ At the moment, our build status is ![](https://api.travis-ci.org/TestRoots/watch
 # Testing
 Being quality-driven, WatchDog makes use of unit testing. the JUnit tests are collected in an Eclipse fragment project, complementing the original Eclipse IDE plugin. 
 
-# Code Review
+# Static Analysis
+In WatchDog, we heavily rely on static analysis to ensure product quality.
+
+### Code Review
 Every change must undergo code review before acceptance into the main branch. This is done by developing on your own local branch, and then filing a pull request for the branch. Another member of the team will review the pull request, and give you feedback.
 
-# Teamscale
+### Automated Static Analysis
 We use a number of configured automated static analysis tools such as FindBugs, Codeclimate and Teamscale to monitor the quality of our product. We use Teamscale as a dashboard to monitor our general product quality. Register yourself here: https://demo.teamscale.com The number of findings in our product should be kept as low as possible. 
 
 # Deployment
