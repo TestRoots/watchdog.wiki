@@ -1,6 +1,8 @@
 On this page, we describe the development process that all team members contributing to TestRoots must adhere to.
 
 # Getting started
+This section gives a brief overview of the steps necessary to have a working development environment for WatchDog. This should work for Linux, Windows, and MacOs.
+
 1. Install Git. Install Eclipse. Install IntelliJ. Details under section IDE on this page. (Optional: Install Eclipse plugins.)
 2. Install Maven.
 3. Clone Git repository branch master.
@@ -10,7 +12,6 @@ On this page, we describe the development process that all team members contribu
 
 
 Study the section "Workflow" to get to know how we develop.
-The latest development build is stored under `http://www.watchdog.testroots.org/updatesite_snaphsot` (checked-out automatically and built on master).
 
 # Workflow
 0. If you are not a core committer: Fork the WatchDog repo.
@@ -24,9 +25,6 @@ The latest development build is stored under `http://www.watchdog.testroots.org/
 # IDE
 WatchDog is an Eclipse and IntelliJ plugin. It is built and written for Java 1.7. Following the "eat your own dog food" principle, all developers should have WatchDog installed and running in their development instance of the IDE. 
 
-
-Get Started To Develop
-----------------------
 In this section, we describe how WatchDog needs to be setup. It is important to have both plugins and development environments set-up to catch potential induced problems even if you only intend to modify one.
 
 ### Eclipse
@@ -53,7 +51,8 @@ To install WatchDog locally, follow the process described on http://testroots.or
 There are two additional options that might be interesting to you:
 
 1. To install your home-built version of WatchDog, click on `Local`. Once you ran step (4), your local build is located under `<Git repository>/WatchDogEclipse/p2updatesite/target/repository` and `<Git repository>/WatchDogIntelliJ/WatchDog/WatchDog.zip`. Add this folder/zip as a plugin. Follow the instructions in the dialogue and restart Eclipse to activate WatchDog. **or**
-2. To install the latest official WatchDog release, enter `http://www.watchdog.testroots.org/updatesite` as a location of the updatesite in Eclipse (or install via the market place). Follow the instructions in the dialogue and restart Eclipse/IntelliJ to activate WatchDog.
+2. The latest development build is stored under `http://www.watchdog.testroots.org/updatesite_snaphsot` (checked-out automatically and built on master).
+
 
 # Issue Task Manager
 We manage our issues and tasks in Github. Every commit must reference an issue on Github in its commit message, like so #(issueId). If a commit closes an issue, this can be done via fixes #(issueId). Non-technical tasks can and should also be managed via Github's issue manager.
