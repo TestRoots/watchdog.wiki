@@ -86,3 +86,13 @@ Creating a new relase involves increasing the version number in several places.
 To make things easier, you can use this command (to bump from 1.0.1 to 1.0.2 in this example):
 `find . -type f ! -path "*.git*" ! -path "*/libs/*" | xargs sed -i 's/1\.0\.1/1\.0\.2/g'`
 Please check the diff before committing!
+
+
+1. Export ZIP for IntelliJ via Build > Prepare Plugin Module ...
+Upload the generated ZIP to the IntelliJ repository
+
+2. Sign the generated Eclipse packages
+
+3. Update update_site on server 
+
+4. Restart server (for updated version string)
