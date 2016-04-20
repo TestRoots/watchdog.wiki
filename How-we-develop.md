@@ -25,15 +25,17 @@ In this section, we describe how WatchDog needs to be setup. It is important to 
 4. Works.
 
 ## IntelliJ
-1. Download IC (for testing/SDK), IU (for development) edition
-2. Run IU, create a new Empty Project, best outside of the git repository to avoid accidentally committing it.
-3. (Under File > Project Structure >) Project, define IC as a new Platform SDK. Select it as the Project SDK for the whole Project.
+1. Download the free IC edition
+2. Run IC, create a new Empty Project, best outside of the git repository to avoid accidentally committing it.
+3. A new window should pop up. Under (if the window does not pop up: File > Project Structure >) Project, define IC as a new Platform SDK. Select it as the Project SDK for the whole Project.
 4. Import WatchDogIntelliJ as an IntelliJ module by selecting the IML file from its subfolder. We now have 1 module in our project.
 5. Import WatchDogCore as an IntelliJ module by selecting the IML file from its subfolder. We now have 2 modules in our project.
-6. Rebuild the project (Build > rebuild). You will receive an error from the Maven Resources Compiler.
-7. Right-click on WatchDogCore, select "Add as Maven project".
-8. File > Project Sturcture and from remove the newly created WatchDogCore module and the fully qualified nl.tudelft.WatchDogCore (leaving "> Core" and WatchDog), as in step 5.
-9. Works.
+6. To get rid of the pop-up warning: Error loading Project: Cannot load facet OSGi (Core), click File > Project Sturcture and select Core > OSGi > Ignore facet
+7. Rebuild the project (Build > rebuild). You might receive an error that the SDK is not configured. Select the correct SDK (the IC that you just downloaded) for both modules.
+9. If you were to prepare to the plugin, you would receive an error from the Maven Resources Compiler.
+10. Right-click on WatchDogCore > pom.xml, select "Add as Maven project".
+11. File > Project Sturcture and from there, remove the newly created WatchDogCore module and the fully qualified nl.tudelft.WatchDogCore (leaving "> Core" and WatchDog), as in step 5.
+12. Works.
 
 As our headless build tool we are using Maven.
 
