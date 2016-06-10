@@ -98,3 +98,10 @@ Upload the generated ZIP to the IntelliJ repository
 3. Update update_site on server 
 
 4. Restart server (for updated version string)
+
+## Sign it
+We only sign Eclipse releases.
+
+1. Go to `git-repo/WatchDogEclipsePlugin/p2updatesite/target/repository`
+2. Make sure `export JAVA_HOME=/usr/lib/jvm/java-8-oracle`
+3. find . -type f -follow -print | xargs -i  jarsigner -keystore "$JAVA_HOME/jre/lib/security/cacerts" -storepass "OURSTOREPASS" -keypass "OURKEYPASS" -verbose '{}' 72a9b5399b49480482699d126b4ee9e5
